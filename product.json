@@ -1,0 +1,115 @@
+{
+  "name": "SeoScout",
+  "shortName": "SeoScout",
+  "tagline": "Local-first on-page SEO audit with AI suggestions",
+  "description": "Paste a URL or page HTML and get an on-page audit: titles, descriptions, headings, image alt text, structured data and page speed hints, plus bring-your-own Gemini key for improvement suggestions built from the page you provide. It audits the pages you provide in your browser and does not crawl your site or track rankings. All data stays on your device. No servers, no accounts, no telemetry.",
+  "theme": "#0e7490",
+  "category": "Productivity",
+  "price": 14.99,
+  "currency": "USD",
+  "platforms": [
+    "PWA",
+    "Microsoft Store"
+  ],
+  "iconShape": "search",
+  "free": {
+    "text": "Unlimited manual page audits plus up to ~20 AI suggestions per month",
+    "aiLimit": "up to ~20 AI suggestions per month"
+  },
+  "pro": {
+    "text": "Everything in Free, unlimited AI suggestions and export of your audit report",
+    "price": "$14.99 once"
+  },
+  "features": [
+    "On-page audit of the page you provide: title, meta description, headings, image alt text, structured data and page speed hints",
+    "Paste a URL (browser fetch when allowed) or paste page HTML for analysis",
+    "AI improvement suggestions from the page you provide (bring your own Gemini key)",
+    "Export your audit report (Pro)",
+    "All data stays on your device (IndexedDB, offline first)",
+    "Installable PWA (Windows, macOS, Linux, Android, iOS browsers)"
+  ],
+  "facts": [
+    {
+      "label": "Storage",
+      "value": "100% on-device (IndexedDB); nothing is uploaded"
+    },
+    {
+      "label": "AI",
+      "value": "Bring-your-own-key Gemini - we are not in the middle"
+    },
+    {
+      "label": "Audit scope",
+      "value": "On-page only - works on the pages you provide in your browser"
+    },
+    {
+      "label": "Price",
+      "value": "$14.99 one-time (Pro); Free tier with soft limits"
+    },
+    {
+      "label": "Privacy",
+      "value": "No servers, no accounts, no telemetry"
+    }
+  ],
+  "comparison": {
+    "title": "SeoScout vs subscription tools",
+    "headers": [
+      "SeoScout",
+      "Subscription tools"
+    ],
+    "rows": [
+      [
+        "$14.99 once",
+        "$10-30/month"
+      ],
+      [
+        "100% on-device",
+        "Cloud account required"
+      ],
+      [
+        "AI with your own key",
+        "AI bundled in the subscription"
+      ]
+    ]
+  },
+  "faq": [
+    {
+      "q": "Does SeoScout guarantee rankings?",
+      "a": "No. SeoScout is an on-page SEO audit tool. It checks the pages you provide and suggests improvements. It does not guarantee search rankings, traffic, or any results; search performance depends on many factors outside its control. It does not connect to search engines, submit pages, or track rankings."
+    },
+    {
+      "q": "Where is my audit data stored?",
+      "a": "On your device in IndexedDB. Nothing is uploaded, and the app works offline."
+    },
+    {
+      "q": "How do the AI suggestions work?",
+      "a": "They use a bring-your-own-key model. The page you provide is sent straight from your browser to the provider you configure (Gemini); we are not in the middle and we do not store the request."
+    },
+    {
+      "q": "Is there a free version?",
+      "a": "Yes - unlimited manual page audits are free, plus up to ~20 AI suggestions per month. Pro unlocks unlimited AI suggestions and report export."
+    },
+    {
+      "q": "How much is Pro?",
+      "a": "$14.99 one-time, no subscription."
+    }
+  ],
+  "differentiator": "One-time price + a fully on-device tool + on-page audits with AI suggestions.",
+  "keywords": [
+    "seo audit",
+    "on-page seo",
+    "seo checker",
+    "meta tags",
+    "heading audit",
+    "alt text",
+    "structured data",
+    "seo tool",
+    "local",
+    "offline",
+    "privacy",
+    "ai seo suggestions"
+  ],
+  "jsonldType": "SoftwareApplication",
+  "social": "SeoScout: Local-first on-page SEO audit with AI suggestions, $14.99 once.",
+  "ai": "Google Gemini (bring your own key)",
+  "crossLinks": []
+}
