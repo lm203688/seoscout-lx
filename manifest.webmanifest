@@ -1,7 +1,7 @@
 {
   "name": "SeoScout",
   "short_name": "SeoScout",
-  "description": "Log feeding, vaccination, weight and care notes for your pets in one local place, see what is due soon, and bring your own Gemini key for AI care tips built from your own records. All data stays on your device. No servers, no accounts, no telemetry.",
+  "description": "Paste a URL or page HTML and get an on-page audit: titles, descriptions, headings, image alt text, structured data and page speed hints, plus bring-your-own Gemini key for improvement suggestions built from the page you provide. It audits the pages you provide in your browser and does not crawl your site or track rankings. All data stays on your device. No servers, no accounts, no telemetry.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#f7f8fb",
